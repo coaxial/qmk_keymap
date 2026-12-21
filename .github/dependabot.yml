@@ -9,9 +9,6 @@ updates:
       npm-dependencies:
         patterns:
           - "*" # Groups all npm updates into one PR
-        update-types:
-          - "minor"
-          - "patch"
 
   - package-ecosystem: "pip"
     directory: "/"
@@ -22,9 +19,6 @@ updates:
       python-dependencies:
         patterns:
           - "*" # Groups all pip updates into one PR
-        update-types:
-          - "minor"
-          - "patch"
 
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -35,6 +29,3 @@ updates:
       github-actions:
         patterns:
           - "*" # Groups all action updates into one PR
-        update-types:
-          - "minor"
-          - "patch"
