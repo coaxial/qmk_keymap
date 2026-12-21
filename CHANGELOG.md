@@ -1,3 +1,13 @@
+# [1.9.0](https://github.com/coaxial/qmk_keymap/compare/v1.8.0...v1.9.0) (2026-12-21)
+
+### Bug Fixes
+
+* check out latest master before semantic release ([#132](https://github.com/coaxial/qmk_keymap/issues/132)) ([4a8e8e7](https://github.com/coaxial/qmk_keymap/commit/4a8e8e7699e25272310a515964562ff9c377ea3b))
+
+### Features
+
+* Swap enter/space and adjust symbol layer ([#130](https://github.com/coaxial/qmk_keymap/issues/130)) ([bf669bf](https://github.com/coaxial/qmk_keymap/commit/bf669bf44d17de6a43c3b8b0e6e18531bcdc3cef))
+
 # [1.8.0](https://github.com/coaxial/qmk_keymap/compare/v1.7.1...v1.8.0) (2026-02-24)
 
 
