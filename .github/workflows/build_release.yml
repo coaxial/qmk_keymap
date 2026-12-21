@@ -184,9 +184,13 @@ jobs:
       - commit_svg
     runs-on: ubuntu-latest
     steps:
+      # Check out the latest master rather than the commit that triggered the
+      # workflow so semantic-release includes the SVG commit pushed by
+      # commit_svg instead of skipping the release because master is behind.
       - name: Checkout repo
         uses: actions/checkout@v7
         with:
+          ref: master
           fetch-depth: 0
 
       - name: Setup NodeJS
