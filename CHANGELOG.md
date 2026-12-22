@@ -1,3 +1,9 @@
+# [1.10.0](https://github.com/coaxial/qmk_keymap/compare/v1.9.0...v1.10.0) (2026-12-22)
+
+### Features
+
+* require double-tap Enter to send Enter ([#136](https://github.com/coaxial/qmk_keymap/issues/136)) ([3f32cbe](https://github.com/coaxial/qmk_keymap/commit/3f32cbe1d822bf72190b5814975513e3f57aa326))
+
 # [1.9.0](https://github.com/coaxial/qmk_keymap/compare/v1.8.0...v1.9.0) (2026-12-21)
 
 ### Bug Fixes
