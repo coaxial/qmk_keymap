@@ -6,5 +6,3 @@ LED_UNDERGLOW_ENABLE = no # No LEDs on my keyboard
 MOUSEKEY_ENABLE = yes     # For the Mouse layer
 OLED_ENABLE = yes
 OLED_SELECT = core        # Use the standard driver for OLED
-TAP_DANCE_ENABLE = yes
-INTROSPECTION_KEYMAP_C = coaxial.c
