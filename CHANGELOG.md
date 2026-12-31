@@ -1,3 +1,9 @@
+# [1.11.0](https://github.com/coaxial/qmk_keymap/compare/v1.10.0...v1.11.0) (2026-12-31)
+
+### Features
+
+* swap space and enter keys ([#138](https://github.com/coaxial/qmk_keymap/issues/138)) ([f2a4eac](https://github.com/coaxial/qmk_keymap/commit/f2a4eac08e1e1f5a9ae0ecfa481303e0423efc4b))
+
 # [1.10.0](https://github.com/coaxial/qmk_keymap/compare/v1.9.0...v1.10.0) (2026-12-22)
 
 ### Features
